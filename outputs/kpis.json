@@ -1,0 +1,13 @@
+{
+  "rows": 10194,
+  "products": 15,
+  "divisions": 3,
+  "orders": 8549,
+  "sales": 141783.63,
+  "gross_profit": 93442.79999999999,
+  "cost": 48340.83,
+  "units": 38654,
+  "gross_margin_pct": 65.90521063679917,
+  "top_profit_product": "Wonka Bar -Scrumdiddlyumptious",
+  "top_profit_division": "Chocolate"
+}
